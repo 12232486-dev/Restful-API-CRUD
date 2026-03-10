@@ -13,8 +13,6 @@ const createUser = async (req, res, next) => {
       });
     }
 
-    const user = await User.create(newUser);
-
     // new user 
     const newUser = {
       name,
@@ -22,7 +20,7 @@ const createUser = async (req, res, next) => {
       age: Number(age)
     };
 
-    
+    const user = await User.create(newUser);
 
   res.status(201).json(user);
   } catch (error) {

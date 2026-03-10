@@ -1,3 +1,5 @@
+const validateEmail = require("../utils/validateEmail");
+
 const validateUser = (req, res, next) => {
   const { name, email, password, age } = req.body;
 

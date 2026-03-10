@@ -12,7 +12,7 @@ const app = express();
 
 connectDB();
 
-app.use(express.json()); // مهم جداً لقراءة JSON
+app.use(express.json()); // Parse JSON bodies
 app.use(helmet());
 app.use(limiter);
 app.use("/api/users", userRoutes);

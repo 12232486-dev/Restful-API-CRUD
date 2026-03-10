@@ -12,10 +12,9 @@ const userSchema = new mongoose.Schema({
     unique: true
   },
 
-  password:{
+  password: {
     type: String,
-    require: true 
-
+    required: true
   },
 
   age: {
